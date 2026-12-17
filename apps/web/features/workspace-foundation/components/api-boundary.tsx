@@ -1,5 +1,4 @@
 import type { ReactElement } from "react";
-import { Button } from "@workspace/ui";
 
 type ApiBoundaryProps = Readonly<{
   baseUrl: string;
@@ -10,9 +9,7 @@ export const ApiBoundary = ({ baseUrl }: ApiBoundaryProps): ReactElement => (
     <span>API boundary</span>
     <div className="flex flex-wrap items-center gap-3">
       <code className="w-fit rounded bg-muted px-2 py-1 font-mono text-xs text-foreground">{baseUrl}</code>
-      <Button asChild size="sm" variant="outline">
-        <a href={`${baseUrl}/health`}>API health</a>
-      </Button>
+      <a className="rounded border border-border px-3 py-1.5 text-foreground" href={`${baseUrl}/health`}>API health</a>
     </div>
   </footer>
 );
