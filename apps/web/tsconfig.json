@@ -2,6 +2,8 @@
   "extends": "@workspace/tsconfig/next.json",
   "compilerOptions": {
     "paths": {
+      "@workspace/ui": ["../../packages/ui/dist/index.d.ts"],
+      "@workspace/ui/*": ["../../packages/ui/dist/*"],
       "@/*": [
         "./*"
       ]

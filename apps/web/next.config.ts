@@ -8,7 +8,10 @@ const nextConfig: NextConfig = {
   agentRules: false,
   reactStrictMode: true,
   turbopack: {
-    root: path.resolve(appRoot, "../..")
+    root: path.resolve(appRoot, "../.."),
+    resolveAlias: {
+      "@workspace/ui": "../../packages/ui/dist/index.js"
+    }
   },
   transpilePackages: ["@workspace/ui"],
   typedRoutes: true

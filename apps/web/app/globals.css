@@ -1,4 +1,4 @@
-@import "@workspace/ui/styles.css";
+@import "../../../packages/ui/src/styles/theme.css";
 
 @source "../**/*.{ts,tsx}";
 @source "../../../packages/ui/src/**/*.{ts,tsx}";
