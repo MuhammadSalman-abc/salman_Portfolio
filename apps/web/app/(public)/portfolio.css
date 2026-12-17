@@ -395,6 +395,15 @@
  .site-footer p{order:3;width:100%;text-align:left}
 }
 
+/* Pull the technology rail into the first viewport on desktop. */
+@media(min-width:761px){
+  .portfolio>.tech-strip{position:relative;z-index:10;margin-top:-196px!important;min-height:62px!important;padding-block:8px!important}
+  .portfolio>.hero:before,.portfolio>.hero:after{transform:translateY(-56px)}
+}
+@media(max-width:760px){
+  .portfolio>.tech-strip{min-height:68px!important;padding-block:8px!important}
+}
+
 /* Keep all three about metrics inside their glass stats panel. */
 .about-copy{padding-right:0!important}
 .about-stats{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:12px!important;width:min(100%,460px)!important;margin-top:26px!important;padding:16px!important}
